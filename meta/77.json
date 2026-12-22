@@ -1,0 +1,20 @@
+{
+  "name": "Lab Free Mint #77",
+  "description": "Lab Free Mint #77 — Monetka Lab free-mint surface on Base.",
+  "image": "https://raw.githubusercontent.com/noisydance/fakemint-meta/main/meta/img.png",
+  "external_url": "https://opensea.io/collection/lab-free-mint",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": 77
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    },
+    {
+      "trait_type": "Surface",
+      "value": "SeaDrop free mint"
+    }
+  ]
+}
