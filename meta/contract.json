@@ -1,0 +1,9 @@
+{
+  "name": "Lab Free Mint",
+  "description": "Monetka Lab free-mint surface on Base. SeaDrop public drop at 0 USDC/ETH; the contract also carries an EIP-2612 permit pull (paid mint authorization) for lab experiments.",
+  "image": "https://raw.githubusercontent.com/noisydance/fakemint-meta/main/meta/img.png",
+  "banner_image": "https://raw.githubusercontent.com/noisydance/fakemint-meta/main/meta/img.png",
+  "external_link": "https://opensea.io/collection/lab-free-mint",
+  "seller_fee_basis_points": 0,
+  "fee_recipient": "0x91fc49787039FFAeFF99a75c02377CE23d5EF058"
+}
