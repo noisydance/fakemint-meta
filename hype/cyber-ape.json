@@ -1,0 +1,7 @@
+{
+  "name": "Cyber Ape",
+  "description": "Cyber Ape — free mint on Base. Lab collection.",
+  "image": "https://raw.githubusercontent.com/noisydance/fakemint-meta/main/hype/cyber-ape.png",
+  "seller_fee_basis_points": 0,
+  "fee_recipient": "0x91fc49787039FFAeFF99a75c02377CE23d5EF058"
+}
